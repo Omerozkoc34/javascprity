@@ -1,0 +1,80 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <style>
+       div p{}
+       #kutu+p{}
+       .yazi{
+        color:red;
+       }
+    </style>
+</head>
+<body>
+    <h2 class="yazi">Sayfa Başlığı</h2>
+    <p>ahmet Lorem, ipsum dolor.</p>
+    <p>ali Lorem ipsum dolor sit.</p>
+    <div id="kutu">
+        <p>Lorem ipsum, dolor sit amet consectetur adipisicing elit. Sit, nisi, maxime quis a labore deleniti ab in, ea laborum illum soluta fugit qui dolorum veritatis sapiente. Ducimus, debitis. Temporibus, molestias.</p>
+        <p>Lorem, ipsum dolor sit amet consectetur adipisicing elit. Blanditiis cum delectus ab dolore tempore nobis quod velit optio assumenda aliquid, iste harum expedita? Autem atque delectus id ratione aperiam? Quisquam?</p>
+        <div>
+            <p class="yazi RENK">Lorem ipsum dolor sit amet.</p>
+        </div>
+    </div>
+
+<div>
+    <img src="images/jerry2.jpg" alt="">
+</div>
+<script>
+console.log(document.querySelector("div div p"));
+console.log(document.querySelectorAll(".yazi").item(1));
+
+document.querySelector("h2").insertAdjacentText("beforeend","merhaba");
+document.querySelector("#kutu div").insertAdjacentHTML("afterbegin",'<h3 class="yazi">Başlık 3</h3>');
+let eleman=document.createElement("p");
+//eleman.innerText="merhaba";
+
+let elemanyazi=document.createTextNode("Bugün hava hiç güzel değil.")
+console.log(elemanyazi)
+eleman.appendChild(elemanyazi);
+
+document.querySelector("#kutu").insertAdjacentElement("afterbegin",eleman);
+console.log(document.querySelector("img").getAttribute("src"));
+document.querySelector("img").setAttribute("src","images/hikaye.jpg");
+
+let resim=document.createElement("img");
+let adres=document.createAttribute("src");
+adres.value="images/thomas.jpg";
+resim.setAttribute("src",adres.value);
+
+document.querySelector("#kutu").insertAdjacentElement("afterbegin",resim);
+
+let yenieleman=`<img src="images/jerry2.jpg">`;
+
+document.querySelector("img").src="images/spike.jpg";
+
+let x=document.createTextNode("merhaba nasılsın")
+
+document.querySelector("#kutu div").appendChild(x);
+
+console.log(document.querySelector("#kutu div").childNodes.item(0))
+
+let y=document.querySelector("#kutu").childNodes.item(1);
+console.log(y)
+document.querySelector("#kutu div").appendChild(y);
+
+console.log(document.querySelectorAll("p"));
+let paragraflar=document.querySelectorAll("p");
+
+for(var item of paragraflar)
+{
+    document.querySelector("#kutu div").appendChild(item);
+}
+
+console.log(document.querySelector("#kutu").nextElementSibling)
+
+</script>
+</body>
+</html>
