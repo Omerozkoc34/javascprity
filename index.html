@@ -3,78 +3,182 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Document</title>
-    <style>
-       div p{}
-       #kutu+p{}
-       .yazi{
-        color:red;
-       }
-    </style>
+    <title>Dental İstanbul</title>
+    <link rel="stylesheet" href="css/style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.2/css/all.min.css"/>
 </head>
 <body>
-    <h2 class="yazi">Sayfa Başlığı</h2>
-    <p>ahmet Lorem, ipsum dolor.</p>
-    <p>ali Lorem ipsum dolor sit.</p>
-    <div id="kutu">
-        <p>Lorem ipsum, dolor sit amet consectetur adipisicing elit. Sit, nisi, maxime quis a labore deleniti ab in, ea laborum illum soluta fugit qui dolorum veritatis sapiente. Ducimus, debitis. Temporibus, molestias.</p>
-        <p>Lorem, ipsum dolor sit amet consectetur adipisicing elit. Blanditiis cum delectus ab dolore tempore nobis quod velit optio assumenda aliquid, iste harum expedita? Autem atque delectus id ratione aperiam? Quisquam?</p>
-        <div>
-            <p class="yazi RENK">Lorem ipsum dolor sit amet.</p>
+
+<div id="container">
+<!-- Fixed araçlar -->
+<div id="pageup">^</div>
+<a href="tel:+902120010101" id="sabit-telefon">+90 212 001 01 01</a>
+
+
+<!-- Header -->
+<header>
+        <section>
+            <img src="img/logo.svg" alt="">
+        </section>
+
+        <section id="header-iletisim">
+            <div>
+                <img src="img/phone-solid.svg" alt="">
+                <a href="tel:+902120010101">+90 212 001 01 01</a>
+            </div>
+            
+            <div>
+                <a href="#"><img src="img/instagram-brands-solid.svg" alt=""></a>
+                <span>English</span>
+            </div>
+        </section>
+</header>
+
+<!-- NAVBAR -->
+<nav>
+    <!-- Hamburger menü butonu -->
+    <div class="menu-toggle">
+        <i class="fas fa-bars"></i>
+    </div>
+    
+    <div class="nav-menu">
+        <!-- Kapatma butonu için özel bir konteyner oluşturuyoruz -->
+        <div class="menu-header">
+            <div class="menu-close">
+                <i class="fas fa-times"></i>
+            </div>
         </div>
+        <ul>
+            <li><a href="#">Hakkımızda</a></li>
+            <li><a href="#">Kliniğimiz</a></li>
+            <li><a href="#">Uzmanlık Alanlarımız</a></li>
+            <li><a href="#">Doktorlarımız</a></li>
+            <li><a href="#">İletişim</a></li>
+        </ul>
+    </div> 
+</nav>
+
+<!-- MAIN -->
+<main>
+    <div id="slideralan">
+        <div id="slidersol">
+            <h2>Dentin Levent'e Hoş geldiniz!</h2>
+            <p>Lorem ipsum dolor sit amet.</p>
+            <a href="#">Kliniğimiz</a>
+        </div>
+
+        <div id="slayt">        </div>
     </div>
 
-<div>
-    <img src="images/jerry2.jpg" alt="">
+
+<!-- Uzmanlık alanı -->
+    <section class="olculendirme">
+        <div id="uzmanlik-yazi">
+            <h2>Uzmanlık Alanlarımız</h2>
+            <p>Lorem ipsum dolor sit amet, consectetur adipisicing elit. Et minima, iste cumque asperiores laboriosam at id officiis expedita nisi. Rerum necessitatibus ipsum quod eaque quis!</p>
+        </div>
+    </section>
+
+<!-- Hizmetler -->
+    <section class="olculendirme">   
+        <div class="uzmanlik-card">
+            <div><a href=""><img src="img/cerrahi.png" alt=""><span>Lorem, ipsum.</span></a></div> 
+            <div><a href=""><img src="img/cerrahi.png" alt=""><span>Lorem, ipsum.</span></a></div>            
+            <div><a href=""><img src="img/cerrahi.png" alt=""><span>Lorem, ipsum.</span></a></div>            
+            <div><a href=""><img src="img/cerrahi.png" alt=""><span>Lorem, ipsum.</span></a></div>            
+        </div>
+
+        <div id="uzmanlik-cardgizli" class="uzmanlik-card">
+            <div><a href=""><img src="img/cerrahi.png" alt=""><span>Lorem, ipsum.</span></a></div> 
+            <div><a href=""><img src="img/cerrahi.png" alt=""><span>Lorem, ipsum.</span></a></div>            
+            <div><a href=""><img src="img/cerrahi.png" alt=""><span>Lorem, ipsum.</span></a></div>            
+            <div><a href=""><img src="img/cerrahi.png" alt=""><span>Lorem, ipsum.</span></a></div>            
+        </div>
+
+        <div><button id="hizmetlerbuton">Tüm Hizmetler</button></div>
+    </section> 
+
+
+
+<!-- nedenbiz -->
+    <section id="nedenbiz">
+        <div class="olculendirme">
+        <h2>Neden Biz?</h2>
+        <p>Lorem ipsum dolor sit amet consectetur adipisicing elit. Asperiores, odio dignissimos eius quo hic dolores, incidunt esse iste necessitatibus quisquam, id a nemo! Similique, blanditiis culpa. Cupiditate similique rem fugiat illo laboriosam? Nam nobis deserunt necessitatibus numquam tempore! Doloribus, et debitis. Vero placeat molestiae veniam, vitae cupiditate quaerat adipisci reprehenderit.</p>
+        <p>Lorem ipsum dolor sit amet consectetur adipisicing elit. Quae, veniam.</p>
+        <p>Lorem ipsum dolor sit amet consectetur adipisicing elit. Modi eaque, earum facilis sequi nostrum minima id velit optio aperiam obcaecati.</p>
+        </div>
+    </section>
+
+
+<!-- form -->
+    <section class="olculendirme form">
+            <div id="uzmanlik-yazi">
+                <h2>Bilgi Formu</h2>
+                <p>Lorem ipsum dolor sit amet, consectetur adipisicing elit. Et minima, iste cumque asperiores laboriosam at id officiis expedita nisi. Rerum necessitatibus ipsum quod eaque quis!</p>
+            </div>
+
+
+            <div class="footer-form">
+                <h3>İletişim Formu</h3>
+                <form id="iletisimFormu">
+                    <div class="form-kutu">
+                        <input type="text" id="adsoyad" placeholder="Ad-Soyad" required>
+                    </div>
+    
+                    <div class="form-kutu">
+                        <input type="tel" id="telefon" placeholder="Telefon" required>
+                    </div>
+    
+                    <div class="form-kutu">
+                        <textarea id="mesaj" placeholder="Mesajınız" required></textarea>
+                    </div>
+    
+                    <button type="reset" class="form-butonlar">Temizle</button>
+                    <button type="submit" class="form-butonlar">Gönder</button>
+                </form>
+            </div>
+        </div>
+
+    </section>
+</main>    
+
+<!-- footer -->
+
+<footer>
+        <div class="iletisim">
+            <div>
+                <h2>Bize Ulaşın</h2>
+                <p>Lorem ipsum dolor sit amet consectetur adipisicing elit. Possimus, nobis?.</p>
+            </div>
+            
+            <div>
+                <h3>Adres</h3>
+                <p>Lorem ipsum dolor sit amet consectetur adipisicing elit. Possimus, nobis?.</p>
+            </div>
+
+            <div>
+                <h3>Telefon</h3>
+                <p>+90 212 001 00 00</p>
+            </div>
+
+            <div>
+                <h3>Email</h3>
+                <p>email@email</p>
+            </div>
+        </div>
+        <div id="maps">
+        <iframe src="https://www.google.com/maps/embed?pb=!1m14!1m8!1m3!1d6014.39438033505!2d29.009523999999995!3d41.086538!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x14cab6651567bd05%3A0x17fff48b76a4e2dd!2sDent%20in%20Levent%20-%20Uzm.Dr.%20G%C3%B6zde%20Alemdar!5e0!3m2!1str!2sus!4v1734418657843!5m2!1str!2sus" width="600" height="450" style="border:0;" allowfullscreen="" loading="lazy" referrerpolicy="no-referrer-when-downgrade"></iframe>
+        </div>
+</footer>
+
+
+
+
+
+
 </div>
-<script>
-console.log(document.querySelector("div div p"));
-console.log(document.querySelectorAll(".yazi").item(1));
 
-document.querySelector("h2").insertAdjacentText("beforeend","merhaba");
-document.querySelector("#kutu div").insertAdjacentHTML("afterbegin",'<h3 class="yazi">Başlık 3</h3>');
-let eleman=document.createElement("p");
-//eleman.innerText="merhaba";
-
-let elemanyazi=document.createTextNode("Bugün hava hiç güzel değil.")
-console.log(elemanyazi)
-eleman.appendChild(elemanyazi);
-
-document.querySelector("#kutu").insertAdjacentElement("afterbegin",eleman);
-console.log(document.querySelector("img").getAttribute("src"));
-document.querySelector("img").setAttribute("src","images/hikaye.jpg");
-
-let resim=document.createElement("img");
-let adres=document.createAttribute("src");
-adres.value="images/thomas.jpg";
-resim.setAttribute("src",adres.value);
-
-document.querySelector("#kutu").insertAdjacentElement("afterbegin",resim);
-
-let yenieleman=`<img src="images/jerry2.jpg">`;
-
-document.querySelector("img").src="images/spike.jpg";
-
-let x=document.createTextNode("merhaba nasılsın")
-
-document.querySelector("#kutu div").appendChild(x);
-
-console.log(document.querySelector("#kutu div").childNodes.item(0))
-
-let y=document.querySelector("#kutu").childNodes.item(1);
-console.log(y)
-document.querySelector("#kutu div").appendChild(y);
-
-console.log(document.querySelectorAll("p"));
-let paragraflar=document.querySelectorAll("p");
-
-for(var item of paragraflar)
-{
-    document.querySelector("#kutu div").appendChild(item);
-}
-
-console.log(document.querySelector("#kutu").nextElementSibling)
-
-</script>
+<script src="js/script.js"></script>
 </body>
 </html>
