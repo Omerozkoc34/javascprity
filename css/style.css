@@ -1,570 +1,388 @@
-*{
-    margin: 0px;
-    padding: 0px;
-    list-style-type: none;
-    text-decoration: none;
-    font-size: 16px;
-    font-family: Verdana, Geneva, Tahoma, sans-serif;
+
+* {
+    margin: 0;
+    padding: 0;
     box-sizing: border-box;
-    color: rgb(47, 47, 47);
-    /* color: rgb(0, 0, 0); */
 }
 
-body{
-    background-color: rgb(255, 255, 255);
+html {
+    scroll-behavior: smooth;
 }
 
-#container{
-    width: 100%; height: auto;
+body {
+    font-family: Arial, sans-serif;
+    color: #333;
+    line-height: 1.6;
 }
 
-.olculendirme{
-    width: 1200px;
-    margin-left: auto;
-    margin-right: auto;
-    padding: 50px;
+a {
+    text-decoration: none;
+    color: inherit;
 }
 
-#pageup{
-    display: none;
-    width: 40px; height: 40px;
-    font-size: 20px;
-    line-height: 40px;
-    text-align: center;
-    border-radius: 20px;
-    color: rgb(255, 255, 255);
-    background-color: rgb(10, 183, 247);
-    position: fixed;
-    right: 20px;
-    bottom: 20px;
+button {
     cursor: pointer;
 }
 
-#pageup:hover{
-    color: rgb(255, 255, 255);
-    background-color: rgb(5, 96, 129);
-}
-
-#sabit-telefon{
-    writing-mode: vertical-lr;
-    width: 40px; height: 250px;
-    font-size: 20px;
-    line-height: 40px;
-    text-align: center;
-    color: rgb(255, 255, 255);
-    background-color: rgb(10, 183, 247);
-    position: fixed;
-    right: 0px;
-    top: 25vh;
-}
-
-#sabit-telefon:hover{
-    background-color: rgb(5, 96, 129);
-}
-
-/* ________________________ */
-/* HEADER */
-
-header{
-    width: 1200px;
-    margin-left: auto;
-    margin-right: auto;
-    margin-top: 30px;
-    margin-bottom: 30px;
+header {
     display: flex;
     justify-content: space-between;
+    align-items: center;
+    padding: 20px 7%;
+    background: #fff;
 }
 
-header img{
-    width: 250px;
+.header-logo img {
+    width: 180px;
 }
 
-#header-iletisim{
+#header-iletisim {
     display: flex;
+    gap: 30px;
+    align-items: center;
+}
+
+#header-iletisim i {
+    color: #009caa;
+    margin-right: 8px;
+}
+
+#header-iletisim a:hover {
+    color: #009caa;
+}
+
+/* NAVBAR */
+
+nav {
+    background: #007f8c;
+    padding: 15px 7%;
+}
+
+.nav-menu ul {
+    display: flex;
+    justify-content: center;
+    gap: 40px;
+    list-style: none;
+}
+
+.nav-menu ul li a {
+    color: white;
+    font-weight: bold;
+}
+
+.nav-menu ul li a:hover {
+    color: #d5faff;
+}
+
+.menu-toggle,
+.menu-kapat {
+    display: none;
+    background: transparent;
+    border: none;
+    color: white;
+    font-size: 25px;
+}
+
+/* ANA ALAN */
+
+#slideralan {
+    min-height: 450px;
+    display: flex;
+    align-items: center;
     justify-content: space-between;
-    font-size: 22px;
+    padding: 50px 7%;
+    background: #eaf8f9;
+    gap: 30px;
 }
 
-#header-iletisim div{
-    margin-right: 20px;
+#slidersol {
+    max-width: 500px;
 }
 
-#header-iletisim img{
-    width: 20px; height: 20px;
-    
+#slidersol h1 {
+    font-size: 38px;
+    color: #007f8c;
+    margin-bottom: 15px;
 }
 
-
-
-/* ________________________ */
-/* NAV */
-
-nav{
-    font-size: 20px;
-    margin-top: 30px;
-    margin-bottom: 10px;
-    border-top: 1px solid rgb(100, 100, 100) ;
-    border-bottom: 1px solid rgb(100, 100, 100) ;
-    padding-top: 2px;
-    padding-bottom: 10px;
-}
-
-nav div{
-    width: 1200px;
-    margin-left: auto;
-    margin-right: auto;
-}
-
-nav hr{
+#slayt img {
     width: 100%;
+    max-width: 450px;
+    border-radius: 15px;
 }
 
-nav ul{
-    display: flex;
-    height: 50px;
-}
-
-nav ul a{
-    color: rgb(47, 47, 47);
-    line-height: 50px;
-    display: block;
-    padding-left: 20px;
-    padding-right: 20px;
-}
-
-nav li a:hover{
-    border-top: 2px solid rgb(10, 183, 247);
-}
-
-.menu-toggle {
-    display: none;
-    cursor: pointer;
-    padding: 15px;
-}
-
-.menu-close{
-    display: none;
-}
-
-
-
-/* ________________________ */
-/* SLIDER ALAN */
-
-#slideralan{
-    width: 1200px; height: 450px;
-    margin-left: auto;
-    margin-right: auto;
-    display: flex;
-    justify-content: space-between;
-}
-
-#slidersol{
-    width: 400px;
-    margin-top: 50px;
-    line-height: 50px;
-    color: rgb(10, 183, 247)!important;
-}
-
-
-#slidersol a{
-    display: block;
-    text-align: center;
-    width: fit-content;
-    margin: 0 auto;
-    width: 200px;
-    line-height: 60px;
-    font-size: 30px;
-    text-align: center;
-    color: rgb(255, 255, 255);
-    background-color: rgb(10, 183, 247);
-    border-radius: 10px;
-}
-
-#slidersol a:hover{
-    font-size: 24px;
-    transition: all .2s;
-    background-color: rgb(5, 96, 129);
-}
-
-
-
-#slayt{
-    width: 700px;
-    background-image: url(../img/dent-slayt.jpg);
-    background-size: 700px 450px;
-    animation-name: degisen_arkaplan;
-    animation-duration: 5s; 
-    animation-iteration-count: infinite;
-}
-
-@keyframes degisen_arkaplan{
-    50%{background-image: url("../img/dent-slayt1.jpg");}
-}
-
-
-/* UZMANLIK ALANI */
-
-#uzmanlik{
-    width: 1200px; height: 450px;
-    margin-left: auto;
-    margin-right: auto;
-}
-
-#uzmanlik-yazi{
-    margin-top: 50px;
-    text-align: center;
-    line-height: 50px;
-
-}
-
-#uzmanlik-yazi h2{
-    font-size: 30px;
-    margin-bottom: 50px;
-}
-
-#uzmanlik-yazi p{
-    font-size: 16px;
-    line-height: 26px;
-}
-
-
-
-/* card */
-.uzmanlik-card{
-    display: flex;
-    flex-wrap: wrap;
-    gap: 20px;
-    justify-content: space-between;
-}
-
-.uzmanlik-card div{
-    width: 250px; height: 250px;
-    border-radius: 10px;
-    background-color: rgb(10, 183, 247);
-    padding: 25px;
+.ana-buton {
+    display: inline-block;
     margin-top: 20px;
-    font-size: 22px;
+    background: #007f8c;
+    color: white;
+    padding: 12px 25px;
+    border-radius: 5px;
+}
+
+.ana-buton:hover {
+    background: #005e68;
+}
+
+/* BÖLÜMLER */
+
+.olculendirme {
+    padding: 65px 7%;
     text-align: center;
 }
 
-.uzmanlik-card div:hover{
-    transition: all .5s;
-    background-color: rgb(5, 96, 129);
-    padding: 50px;
-}
-
-.uzmanlik-card img{
-    width: 150px; height: 150px;
-    align-content: center;
-}
-
-#uzmanlik-cardgizli{
-    display: none;
-}
-
-#uzmanlik-cardgizli.active {
-    display: flex;
-}
-
-#hizmetlerbuton{
-    display: block;
-    width: 300px; height: 60px;
-    line-height: 60px;
-    font-size: 30px;
-    text-align: center;
-    color: rgb(255, 255, 255);
-    background-color: rgb(10, 183, 247);
-    border-radius: 10px;
-    border: 0px;
-    margin-top: 20px;
-    margin-left: auto;
-    margin-right: auto;
-    cursor: pointer;
-}
-
-#hizmetlerbuton:hover{
-    font-size: 24px;
-    transition: all .2s;
-    background-color: rgb(5, 96, 129);
-}
-
-
-/* ________________________ */
-/* NEDEN BIZ */
-
-#nedenbiz{
-    clear: both;
-    width: 100%;
-    text-align: left;
-    color: rgb(255, 255, 255);
-    background-color: rgb(208, 208, 208);
-    margin-top: 50px;
-}
-
-#nedenbiz h2{
+h2 {
+    color: #007f8c;
     margin-bottom: 20px;
 }
 
+#uzmanlik-yazi {
+    max-width: 750px;
+    margin: auto;
+    text-align: center;
+}
 
+/* HİZMET KARTLARI */
 
-/* ________________________ */
+.uzmanlik-card {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 20px;
+    margin-top: 35px;
+}
+
+.hizmet-kart {
+    border-radius: 10px;
+    overflow: hidden;
+    box-shadow: 0 3px 12px rgba(0,0,0,.12);
+    transition: .3s;
+}
+
+.hizmet-kart:hover {
+    transform: translateY(-5px);
+}
+
+.hizmet-kart img {
+    width: 100%;
+    height: 180px;
+    object-fit: cover;
+}
+
+.hizmet-kart span {
+    display: block;
+    padding: 15px;
+    font-weight: bold;
+}
+
+.gizli {
+    display: none;
+}
+
+#hizmetlerbuton {
+    margin-top: 30px;
+    padding: 13px 30px;
+    background: #007f8c;
+    color: white;
+    border: none;
+    border-radius: 5px;
+}
+
+/* NEDEN BİZ */
+
+#nedenbiz {
+    background: #eaf8f9;
+    padding: 60px 0;
+    text-align: center;
+}
+
+#nedenbiz p {
+    margin: 15px auto;
+    max-width: 750px;
+}
+
+/* FORM */
+
+.formu {
+    background: #f7fafa;
+}
+
+.altbilgi-formu {
+    max-width: 600px;
+    margin: 30px auto 0;
+    padding: 30px;
+    background: white;
+    border-radius: 10px;
+    box-shadow: 0 3px 15px rgba(0,0,0,.08);
+}
+
+.form-kutu {
+    margin-bottom: 15px;
+}
+
+.form-kutu input,
+.form-kutu textarea {
+    width: 100%;
+    padding: 14px;
+    border: 1px solid #ccc;
+    border-radius: 5px;
+    font-size: 16px;
+}
+
+.form-kutu textarea {
+    height: 130px;
+    resize: vertical;
+}
+
+.form-butonlar {
+    padding: 12px 20px;
+    border: none;
+    background: #007f8c;
+    color: white;
+    border-radius: 5px;
+    margin: 5px;
+}
+
+.form-butonlar:hover,
+#hizmetlerbuton:hover {
+    background: #005e68;
+}
+
 /* FOOTER */
 
-footer{
-    display: flex;
-    justify-content: space-between;
-    align-items: flex-start;
-    gap: 20px;
-    width: 1200px;
-    margin-left: auto;
-    margin-right: auto;
+footer {
+    background: #123d45;
+    color: white;
+    padding: 40px 7% 15px;
 }
 
 .iletisim {
-    flex: 1;
-    padding: 60px 20px;
-    max-width: 800px;
-    margin: 0 auto;
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 25px;
+    margin-bottom: 30px;
 }
 
-.iletisim div {
-    margin-bottom: 10px;
-    text-align: center;
-    border-bottom: 1px solid rgba(100, 100, 100, 0.4);
-}
-
-.iletisim div:last-child {
-    border-bottom: none;
-}
-
-.iletisim h2 {
-    font-size: 32px;
-    margin-bottom: 15px;
-}
-
+.iletisim h2,
 .iletisim h3 {
-    font-size: 24px;
+    color: #6ee5ed;
     margin-bottom: 10px;
 }
 
-.iletisim p {
-    line-height: 1.6;
-    color: #666;
+#haritalar iframe {
+    border-radius: 8px;
 }
 
-#maps {
-    flex: 1;
+.copyright {
+    text-align: center;
+    margin-top: 25px;
 }
 
-#maps iframe {
-    width: 100%;
-    height: 450px;
-}
+/* SABİT BUTONLAR */
 
-/* ________________________ */
-/* FORM */
-
-.form{
-    width: 100%;
-    border-bottom: 5px solid rgb(7, 117, 158);
-}
-
-.formelemanlari{
-    width: 1200px;
-    margin-left: auto;
-    margin-right: auto;
-    margin-top: 30px;
-    font-size: 16px;
-    line-height: 32px;
-    text-align: left;
-}
-
-
-/* Form Stilleri */
-
-.footer-form{
-    max-width: 600px;
-    margin: 20px auto 0px auto;
-    padding-top: 10px;
-    padding-bottom: 10px;
-}
-
-.form-kutu{
-    margin-bottom: 15px;
-}
-
-    .form-kutu input, .form-kutu textarea{
-        width: 100%;
-        padding: 10px;
-        border: 1px solid rgb(221, 221, 221);
-        border-radius: 4px;
-        font-size: 14px;
-    }
-
-    .form-kutu textarea{
-        height: 120px;
-        resize: vertical;
-    }
-
-.form-butonlar{
-    background-color: rgb(55, 192, 251);
-    color: rgb(255, 255, 255);
-    padding: 12px 25px;
+#pageup {
+    display: none;
+    position: fixed;
+    right: 20px;
+    bottom: 85px;
+    width: 45px;
+    height: 45px;
+    background: #007f8c;
+    color: white;
     border: none;
-    border-radius: 10px;
-    cursor: pointer;
-    transition-property: background-color;
-    transition-duration: 0.3s;
+    border-radius: 50%;
+    z-index: 1000;
 }
 
-    .form-butonlar:hover{
-        background-color: rgb(0, 115, 164);
-    }
+#sabit-telefon {
+    position: fixed;
+    right: 20px;
+    bottom: 20px;
+    padding: 12px 18px;
+    background: #007f8c;
+    color: white;
+    border-radius: 30px;
+    z-index: 1000;
+}
 
+/* MOBİL */
 
+@media (max-width: 768px) {
 
-
-
-/* ________________________ */
-/* MOBILE */
-@media screen and (max-width: 576px) {
-   
-   .olculendirme{
-        width: 100%;
-    }
-    
-    header{
-        width: 100%;
-        padding: 20px 10px 10px 10px;
-    }
-
-    #header-iletisim{
-        display: none;
-    }
-
-    #slideralan{
-        width: 100%;
+    header {
         flex-direction: column;
+        gap: 15px;
     }
 
-    #slidersol {
-        width: 100%;
-        text-align: center;
-        padding: 20px;
+    #header-iletisim {
+        flex-wrap: wrap;
+        justify-content: center;
+        gap: 15px;
     }
-    
-    #slayt {
-        width: 100%;
-        height: 300px;
-        background-size: cover;
-        background-position: center;
+
+    nav {
+        text-align: right;
     }
 
     .menu-toggle {
-        width: 100%;
-        display: block;
+        display: inline-block;
     }
 
     .nav-menu {
+        display: none;
         position: fixed;
-        left: -100%;
         top: 0;
-        width: 250px;
+        right: 0;
+        width: 280px;
         height: 100vh;
-        background-color: white;
-        box-shadow: -2px 0 5px rgba(0,0,0,0.1);
-        transition: 0.3s ease;
-        z-index: 999;
+        background: #007f8c;
+        z-index: 2000;
+        padding: 20px;
     }
 
     .nav-menu.active {
-        left: 0;
+        display: block;
+    }
+
+    .menu-basligi {
+        text-align: right;
+        margin-bottom: 30px;
+    }
+
+    .menu-kapat {
+        display: inline-block;
     }
 
     .nav-menu ul {
         flex-direction: column;
-        padding: 60px 0;
-        padding-top: 0;
+        gap: 25px;
+        text-align: left;
     }
 
-    .nav-menu ul li {
-        margin: 15px 0;
+    #slideralan {
+        flex-direction: column;
+        text-align: center;
     }
 
-    .menu-header {
-        position: relative;
-        height: 60px;
-        }
-    
-    .menu-close {
-        display: block;
-        position: absolute;
-        top: 15px;
-        left: 25px;
-        cursor: pointer;
-        color: #000;
-        display: block;
-        z-index: 1000;
-        padding: 5px;
+    #slidersol h1 {
+        font-size: 28px;
     }
-        
-        .menu-close i{
-            font-size: 40px;
-        }
 
     .uzmanlik-card {
-        flex-direction: column;
-        align-items: center;
-        gap: 15px;
+        grid-template-columns: repeat(2, 1fr);
     }
-    
-    .uzmanlik-card div {
-        width: 100%;
-        max-width: 300px;
-    }
-
-    .uzmanlik-card img{
-        width: 90%;
-        
-    }   
-
-
 
     .iletisim {
-        padding: 40px 15px;
-        display: flex;
-        flex-direction: column;
-        gap: 20px;
-    }
-
-    .iletisim div {
-        margin-bottom: 0;
-    }
-
-    .iletisim h2 {
-        font-size: 28px;
-        margin-bottom: 10px;
-    }
-
-    .iletisim h3 {
-        font-size: 20px;
-        margin-bottom: 8px;
-    }
-
-    footer {
-        width: 100%;
-        flex-direction: column;
-    }
-
-    .iletisim, #maps {
-        width: 100%;
+        grid-template-columns: repeat(2, 1fr);
     }
 }
 
+@media (max-width: 450px) {
+    .uzmanlik-card,
+    .iletisim {
+        grid-template-columns: 1fr;
+    }
 
-
-
-
-
-
+    #sabit-telefon {
+        font-size: 13px;
+    }
+}
